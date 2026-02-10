@@ -1,0 +1,9 @@
+{
+    "display_name": "Silly Tavern themes",
+    "description": "Silly Tavern themes",
+    "version": "1.0.0",
+    "author": "User",
+    "loading_order": 100,
+    "requires": [],
+    "js": "index.js"
+}
